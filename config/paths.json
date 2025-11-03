@@ -1,0 +1,26 @@
+{
+  "marketResearch": {
+    "basePath": "../unson-os-market-research/pb000_deliverables/executions",
+    "defaultExecution": "exec_20250925_mcp_auto_complete",
+    "files": {
+      "personaProfiles": "persona_profiles.md",
+      "personaInsights": "persona_insights.json",
+      "issueAnalysis": "issue_analysis.md",
+      "solutionIdeas": "solution_ideas.md",
+      "competitiveAnalysis": "competitive_analysis.md",
+      "finalPositioning": "final_positioning.md",
+      "executiveSummary": "executive_summary.md"
+    }
+  },
+  "output": {
+    "basePath": "./output",
+    "personas": {
+      "education": "./output/education",
+      "freelancer": "./output/freelancer",
+      "enterprise": "./output/enterprise"
+    }
+  },
+  "templates": {
+    "basePath": "./src/templates"
+  }
+}
